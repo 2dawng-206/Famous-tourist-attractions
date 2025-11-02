@@ -1,0 +1,46 @@
+body {
+  font-family: Arial, sans-serif;
+  text-align: center;
+  background-color: #f8f8f8;
+}
+
+#gallery {
+  width: 80%;
+  margin: auto;
+}
+
+#largeImage {
+  height: 600px;
+  background-color: #ddd;
+  background-size: cover;
+  background-position: center;
+  margin-bottom: 20px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: #333;
+  padding: 10px;
+}
+
+#thumbs {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 15px;
+}
+
+figure {
+  width: 150px;
+}
+
+img {
+  width: 100%;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: transform 0.2s;
+}
+
+img:hover, img:focus {
+  transform: scale(1.1);
+  outline: 2px solid #009688;
+}
